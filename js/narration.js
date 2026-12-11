@@ -1,0 +1,118 @@
+// Every line the narrator can say. Audio lives in audio/<id>.mp3, recorded with
+// HeyGen Voice (free) through OpenRouter: see tools/record_narration.py.
+// If a clip is missing, the device's own voice reads the line instead.
+// Keep one entry per line in the form   id: "text",   (the recorder reads this file).
+window.CT = window.CT || {};
+CT.LINES = {
+  // start and help
+  intro: "Welcome to the toy shop, after dark. Shh! The toys are hiding. Tap the glowing circles to walk. Drag the screen, or tap the arrows, to look around. When you see the toy, tap it!",
+  hint_wait: "Need some help? Tap the light bulb for a clue.",
+  follow_gold: "Follow the gold circles. The toy is that way.",
+  too_far: "It is too far away. Walk a little closer.",
+  keep_looking: "That is not the one. Keep looking!",
+
+  // milestones and the end
+  milestone_5: "Five toys found! Oh no, the lights are flickering. The toys have moved!",
+  milestone_10: "Ten toys found! Did you hear that? The toys have moved again!",
+  milestone_15: "Fifteen toys found! Only five more. The toys are hiding again!",
+  win: "You found all twenty toys! The toys are going back to sleep. You are a very brave toy finder!",
+
+  // jump scares
+  scare_1: "Boo! Ha ha. It is only a toy. Keep going!",
+  scare_2: "Eek! That gave me a fright! It is only a toy.",
+  scare_3: "Did you jump? I did! Let's keep looking.",
+
+  // spooky whispers
+  whisper_1: "Did that toy just move?",
+  whisper_2: "Shh. I heard something.",
+  whisper_3: "Who turned off the lights?",
+  whisper_4: "I think the toys are watching us.",
+
+  // find the toy
+  find_teddy: "Can you find the teddy bear?",
+  find_doll: "Can you find the rag doll?",
+  find_robot: "Can you find the robot?",
+  find_horse: "Can you find the rocking horse?",
+  find_soldier: "Can you find the toy soldier?",
+  find_jack: "Can you find the jack in the box?",
+  find_top: "Can you find the spinning top?",
+  find_ball: "Can you find the ball?",
+  find_train: "Can you find the train?",
+  find_car: "Can you find the car?",
+  find_duck: "Can you find the rubber duck?",
+  find_drum: "Can you find the drum?",
+  find_yoyo: "Can you find the yo-yo?",
+  find_kite: "Can you find the kite?",
+  find_clown: "Can you find the clown?",
+  find_dino: "Can you find the dinosaur?",
+  find_blocks: "Can you find the blocks?",
+  find_boat: "Can you find the boat?",
+  find_musicbox: "Can you find the music box?",
+  find_rocket: "Can you find the rocket?",
+
+  // clues
+  hint_teddy: "It is soft and brown. It has two round ears.",
+  hint_doll: "She has yellow hair and a red dress.",
+  hint_robot: "It is grey and made of metal. Its eyes glow blue.",
+  hint_horse: "It has four legs, and it rocks back and forth.",
+  hint_soldier: "He has a tall black hat and a red coat.",
+  hint_jack: "It is a box with a handle. Something pops out!",
+  hint_top: "It is stripy. It spins round and round.",
+  hint_ball: "It is round and stripy. It bounces.",
+  hint_train: "It has wheels and a chimney. Choo choo!",
+  hint_car: "It is blue, with four wheels and two bright lights.",
+  hint_duck: "It is yellow, and it floats in the bath.",
+  hint_drum: "It is red. You hit it to go bang, bang.",
+  hint_yoyo: "It goes up and down on a string.",
+  hint_kite: "It has four colours, and a long tail with bows.",
+  hint_clown: "He has a big red nose and a pointy hat.",
+  hint_dino: "It is green, with spikes and a long tail.",
+  hint_blocks: "There are three. They have the letters A, B and C.",
+  hint_boat: "It has a white sail. It floats on water.",
+  hint_musicbox: "It is a pink box. A dancer spins on top.",
+  hint_rocket: "It is white and red, and pointy. It flies to the moon.",
+
+  // found it
+  found_teddy: "You found the teddy bear! Well done!",
+  found_doll: "You found the rag doll! Well done!",
+  found_robot: "You found the robot! Well done!",
+  found_horse: "You found the rocking horse! Well done!",
+  found_soldier: "You found the toy soldier! Well done!",
+  found_jack: "You found the jack in the box! Well done!",
+  found_top: "You found the spinning top! Well done!",
+  found_ball: "You found the ball! Well done!",
+  found_train: "You found the train! Well done!",
+  found_car: "You found the car! Well done!",
+  found_duck: "You found the rubber duck! Well done!",
+  found_drum: "You found the drum! Well done!",
+  found_yoyo: "You found the yo-yo! Well done!",
+  found_kite: "You found the kite! Well done!",
+  found_clown: "You found the clown! Well done!",
+  found_dino: "You found the dinosaur! Well done!",
+  found_blocks: "You found the blocks! Well done!",
+  found_boat: "You found the boat! Well done!",
+  found_musicbox: "You found the music box! Well done!",
+  found_rocket: "You found the rocket! Well done!",
+
+  // wrong toy
+  is_teddy: "Oh! That is the teddy bear.",
+  is_doll: "Oh! That is the rag doll.",
+  is_robot: "Oh! That is the robot.",
+  is_horse: "Oh! That is the rocking horse.",
+  is_soldier: "Oh! That is the toy soldier.",
+  is_jack: "Oh! That is the jack in the box.",
+  is_top: "Oh! That is the spinning top.",
+  is_ball: "Oh! That is the ball.",
+  is_train: "Oh! That is the train.",
+  is_car: "Oh! That is the car.",
+  is_duck: "Oh! That is the rubber duck.",
+  is_drum: "Oh! That is the drum.",
+  is_yoyo: "Oh! That is the yo-yo.",
+  is_kite: "Oh! That is the kite.",
+  is_clown: "Oh! That is the clown.",
+  is_dino: "Oh! That is the dinosaur.",
+  is_blocks: "Oh! Those are the blocks.",
+  is_boat: "Oh! That is the boat.",
+  is_musicbox: "Oh! That is the music box.",
+  is_rocket: "Oh! That is the rocket.",
+};
